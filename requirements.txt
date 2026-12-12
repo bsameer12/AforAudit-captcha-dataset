@@ -1,0 +1,9 @@
+# Python deps for training/inference.
+# torch 2.0.1 is what this dataset was trained with; newer versions are fine.
+# Keep numpy<2 if using torch 2.0.x (its NumPy bridge is 1.x-only).
+numpy<2
+torch>=2.0.1
+torchvision>=0.15.2
+Pillow>=9.5
+onnx==1.15.0
+onnxruntime>=1.17,<1.18
