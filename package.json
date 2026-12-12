@@ -1,0 +1,19 @@
+{
+  "name": "aforaudit-captcha-dataset",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Labeled IRD taxpayer-portal captcha dataset and CNN-CTC recognizer",
+  "scripts": {
+    "collect": "node bin/collect.js --count 2000 --resume",
+    "synthetic": "node bin/generate_synthetic.js --count 30000",
+    "split": "python3 bin/make_split.py",
+    "train": "python3 train/train.py --arch cnn --pretrain-epochs 14 --finetune-epochs 8",
+    "predict": "python3 bin/predict.py",
+    "pipeline": "./run_pipeline.sh"
+  },
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "dependencies": {
+    "puppeteer-core": "^24.43.1"
+  }
+}

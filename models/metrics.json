@@ -1,0 +1,30 @@
+{
+  "device": "cpu",
+  "arch": "cnn",
+  "real_split": {
+    "train": 1600,
+    "val": 200,
+    "test": 200
+  },
+  "synthetic_used": 5000,
+  "params_m": 1.183,
+  "best": {
+    "acc": 0.95,
+    "char": 0.98625,
+    "stage": "pretrain",
+    "epoch": 9
+  },
+  "test_exact": 0.91,
+  "test_char": 0.97375,
+  "external": {
+    "pred": "J1JM",
+    "true": "J1JM",
+    "ok": true
+  },
+  "charset": "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+  "img_hw": [
+    32,
+    128
+  ],
+  "torch": "2.0.1"
+}

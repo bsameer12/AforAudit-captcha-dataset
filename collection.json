@@ -1,0 +1,9 @@
+{
+  "portal": "https://taxpayerportal.ird.gov.np/taxpayer/app.html",
+  "collectedAt": "2026-12-12T04:41:53.190Z",
+  "total": 2000,
+  "chrome": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+  "generator": "Math.random().toString(36).substring(2,6).toUpperCase()",
+  "labelSource": "drawCaptcha(text) hook, cross-checked against hidden field",
+  "charset": "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+}
