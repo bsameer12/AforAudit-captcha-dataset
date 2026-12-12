@@ -21,6 +21,10 @@ Pretrained on 30,000 synthetic samples produced by the portal's own
 harvested images. See `../training_report.md` and `metrics.json` for the exact
 run.
 
+Final results (ONNX, 200 held-out real images): **99.5% exact**, **99.88%**
+character accuracy, per-position 100 / 100 / 99.5 / 100%. The external `J1JM`
+sample decodes correctly at 0.9987 confidence. One failure (`QVFC → QVPC`).
+
 ## Reproduce
 
 ```bash

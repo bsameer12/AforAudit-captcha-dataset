@@ -6,16 +6,16 @@
     "val": 200,
     "test": 200
   },
-  "synthetic_used": 5000,
+  "synthetic_used": 30000,
   "params_m": 1.183,
   "best": {
-    "acc": 0.95,
-    "char": 0.98625,
+    "acc": 1.0,
+    "char": 1.0,
     "stage": "pretrain",
-    "epoch": 9
+    "epoch": 7
   },
-  "test_exact": 0.91,
-  "test_char": 0.97375,
+  "test_exact": 0.995,
+  "test_char": 0.99875,
   "external": {
     "pred": "J1JM",
     "true": "J1JM",

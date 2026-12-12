@@ -97,12 +97,18 @@ Input: 32 × 128 grayscale. Output: 32 timesteps × 37 classes (blank + 36 chars
 
 | Metric | Value |
 |---|---|
-| Real validation exact-match (best) | see `models/metrics.json` |
-| Real test exact-match (200 images) | see `models/metrics.json` |
-| External sample `J1JM` | see `models/metrics.json` |
+| Real validation exact-match (best) | **100.0%** (200 images, epoch 7) |
+| Real test exact-match (200 images) | **99.5%** (199/200) |
+| Real test character accuracy | **99.88%** |
+| Per-position accuracy | 100% / 100% / 99.5% / 100% |
+| External sample `J1JM` | **`J1JM`** correct, 0.9987 confidence |
+| ONNX vs PyTorch parity | identical predictions |
+| Mean test confidence | 0.983 (min 0.524) |
 
-`training_report.md` and `models/metrics.json` are written by the trainer and
-are the source of truth for the numbers in this repo.
+The single test failure is `QVFC → QVPC` — an `F`/`P` confusion caused by the
+strike-through line. Training used early stopping (pretrain stopped at epoch 11,
+fine-tune at epoch 5); `models/metrics.json` and `training_report.md` are the
+source of truth.
 
 ## 4. Reproduce
 

@@ -1,0 +1,24 @@
+{
+  "backend": "onnx",
+  "split": "test",
+  "samples": 200,
+  "exact": 0.995,
+  "char": 0.99875,
+  "per_position": {
+    "0": 1.0,
+    "1": 1.0,
+    "2": 0.995,
+    "3": 1.0
+  },
+  "mean_confidence": 0.9828714233636856,
+  "min_confidence": 0.5242884159088135,
+  "failures": [
+    {
+      "file": "01186.png",
+      "true": "QVFC",
+      "pred": "QVPC",
+      "conf": 0.9616
+    }
+  ],
+  "n_failures": 1
+}

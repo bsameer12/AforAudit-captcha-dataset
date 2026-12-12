@@ -1,13 +1,13 @@
 # IRD captcha model training report
 
-- Date: 2026-12-12 10:43:08
+- Date: 2026-12-12 11:28:21
 - Device: `cpu`
 - Real split: {'train': 1600, 'val': 200, 'test': 200}
-- Synthetic pretrain samples: 5000
+- Synthetic pretrain samples: 30000
 - Parameters: 1.183 M
-- Best real-val exact: 0.9500 (stage `pretrain`, epoch 9)
-- Real test exact: 0.9100
-- Real test char accuracy: 0.9738
+- Best real-val exact: 1.0000 (stage `pretrain`, epoch 7)
+- Real test exact: 0.9950
+- Real test char accuracy: 0.9988
 - External sample `J1JM`: predicted `J1JM` (correct)
 
 ## Label distribution
